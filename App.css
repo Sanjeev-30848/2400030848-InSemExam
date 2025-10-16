@@ -1,0 +1,117 @@
+/*
+Terminal quick commands (run from d:\todoapp):
+
+1) Verify Node:
+   node -v
+
+2) If this is already a Vite project (has package.json):
+   cd /d d:\todoapp
+   npm install
+   npm run dev
+
+3) If no package.json (create a Vite React project in-place):
+   cd /d d:\todoapp
+   npm create vite@latest . -- --template react
+   npm install
+   npm run dev
+
+Alternatives:
+- Using yarn:
+   yarn create vite . --template react
+   yarn
+   yarn dev
+
+- Using pnpm:
+   pnpm create vite . --template react
+   pnpm install
+   pnpm dev
+
+Notes:
+- Open the printed localhost URL in your browser.
+- Stop the dev server with Ctrl+C.
+- If using VS Code, open integrated terminal: Ctrl+` and run the same commands.
+*/
+
+body {
+  /* page background — change these colors to taste */
+  background: linear-gradient(135deg, #f0f8ff 0%, #e6f7ff 50%, #ffffff 100%);
+}
+
+.todo-container {
+  /* added background so the container stands out from the page background */
+  background: rgba(255, 255, 255, 0.95);
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.input-area {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.input-area input {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px 0 0 4px;
+  font-size: 16px;
+}
+
+.input-area button {
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.input-area button:hover {
+  background-color: #0056b3;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: #f9f9f9;
+  border: 1px solid #eee;
+  border-radius: 4px;
+}
+
+.delete-button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background-color: #c82333;
+}
+
+.empty-message {
+  text-align: center;
+  color: #777;
+  margin-top: 20px;
+}
